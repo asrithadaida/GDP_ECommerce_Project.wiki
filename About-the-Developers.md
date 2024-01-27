@@ -34,7 +34,7 @@ Strengths:
 
 GitHub username : Chityala201
 
-[GitHub profile Link](https://github.com/Chityala201)
+[GitHub Profile Link](https://github.com/Chityala201)
 
 > Strengths :
  * HTML
