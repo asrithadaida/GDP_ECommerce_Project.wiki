@@ -10,6 +10,7 @@ GitHub Username: kodhandampriyankareddy
   * Selenium Testing
   * Java
   * SQL
+
 GitHub Username: SravyaVannemreddy
 
 Github profile: (https://github.com/SravyaVannemreddy)
@@ -23,6 +24,7 @@ Strengths:
 -CSS
 
 GitHub username : kavyasree05
+
 GitHub profile: (https://github.com/kavyasree05)
 Strengths:
 1.HTML
