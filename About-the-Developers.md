@@ -22,4 +22,12 @@ Strengths:
 -HTML
 -CSS
 
+GitHub username : kavyasree05
+GitHub profile: (https://github.com/kavyasree05)
+Strengths:
+1.HTML
+2.CSS
+3.SQL
+4.Java
+
 
