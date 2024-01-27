@@ -37,7 +37,6 @@ GitHub username : Chityala201
 [GitHub profile Link](https://github.com/Chityala201)
 
 * Strengths :
-
  * HTML
  * AWS DEVOPS
  * JAVA
