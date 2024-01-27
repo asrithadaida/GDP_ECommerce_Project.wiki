@@ -32,4 +32,12 @@ Strengths:
 3.SQL
 4.Java
 
+GitHub username : Chityala201
+GitHub profile : https://github.com/Chityala201
+Strengths :
+1. HTML
+2. AWS DEVOPS
+3. JAVA
+4. SQL
+
 
