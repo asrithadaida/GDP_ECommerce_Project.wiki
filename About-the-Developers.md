@@ -42,4 +42,16 @@ GitHub username : Chityala201
  * JAVA
  * SQL
 
+GitHub Username: asrithadaida
+
+[Asritha Daida](https://github.com/asrithadaida)
+
+* Strengths
+  * Java
+  * SQL
+  * HTML
+  * CSS
+  * JavaScript
+  * Apex
+
 
