@@ -54,4 +54,15 @@ GitHub Username: asrithadaida
   * JavaScript
   * Apex
 
+GitHub Username: sai000teja007
+
+[GitHub Profile Link](https://github.com/sai000teja007)
+
+* Strengths
+  * Java
+  * SQL
+  * HTML
+  * CSS
+  
+
 
