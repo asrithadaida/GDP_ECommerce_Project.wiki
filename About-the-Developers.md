@@ -10,3 +10,16 @@ GitHub Username: kodhandampriyankareddy
   * Selenium Testing
   * Java
   * SQL
+GitHub Username: SravyaVannemreddy
+
+Github profile: (https://github.com/SravyaVannemreddy)
+
+Strengths:
+-Selenium Testing with java
+-Manual Testing
+-SQL
+-Java
+-HTML
+-CSS
+
+
