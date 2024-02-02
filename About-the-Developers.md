@@ -2,7 +2,7 @@ Welcome to the E-Commerce-Shopping wiki page!
 
 GitHub Username: kodhandampriyankareddy
 
-[GitHub Profile](https://github.com/kodhandampriyankareddy)
+GitHub Pages link:
 
 * Strengths
   * HTML
@@ -13,56 +13,56 @@ GitHub Username: kodhandampriyankareddy
 
 GitHub Username: SravyaVannemreddy
 
-Github profile: (https://github.com/SravyaVannemreddy)
+GitHub Pages link:
 
-Strengths:
--Selenium Testing with java
--Manual Testing
--SQL
--Java
--HTML
--CSS
+* Strengths:
+* Selenium Testing with java
+* Manual Testing
+* SQL
+* Java
+* HTML
+* CSS
 
 GitHub username : kavyasree05
 
-GitHub profile: (https://github.com/kavyasree05)
-Strengths:
-1.HTML
-2.CSS
-3.SQL
-4.Java
+GitHub Pages link: 
+* Strengths:
+* 1.HTML
+* 2.CSS
+* 3.SQL
+* 4.Java
 
 GitHub username : Chityala201
 
-[GitHub Profile Link](https://github.com/Chityala201)
+GitHub Pages link:
 
-> Strengths :
- * HTML
- * AWS DEVOPS
- * JAVA
- * SQL
+* Strengths
+* HTML
+* AWS DEVOPS
+* JAVA
+* SQL
 
 GitHub Username: asrithadaida
 
-[Asritha Daida](https://github.com/asrithadaida)
+GitHub Pages link:
 
 * Strengths
-  * Java
-  * SQL
-  * HTML
-  * CSS
-  * JavaScript
-  * Apex
+* Java
+* SQL
+* HTML
+* CSS
+* JavaScript
+* Apex
 
 GitHub Username: sai000teja007
 
-[GitHub Profile Link](https://github.com/sai000teja007)
+GitHub Pages link:
 
 * Strengths
-  * Java
-  * SQL
-  * HTML
-  * CSS
+* Java
+* SQL
+* HTML
+* CSS
   
 
 
