@@ -13,7 +13,7 @@ GitHub Project link: https://github.com/asrithadaida/GDP_ECommerce_Project
 
 GitHub Username: SravyaVannemreddy
 
-GitHub Pages link: https://github.com/asrithadaida/GDP_ECommerce_Project
+GitHub Project link: https://github.com/asrithadaida/GDP_ECommerce_Project
 
 * Strengths:
 * Selenium Testing with java
@@ -25,7 +25,7 @@ GitHub Pages link: https://github.com/asrithadaida/GDP_ECommerce_Project
 
 GitHub username : kavyasree05
 
-GitHub Pages link: https://github.com/asrithadaida/GDP_ECommerce_Project
+GitHub Project link: https://github.com/asrithadaida/GDP_ECommerce_Project
 * Strengths:
 * 1.HTML
 * 2.CSS
@@ -34,7 +34,7 @@ GitHub Pages link: https://github.com/asrithadaida/GDP_ECommerce_Project
 
 GitHub username : Chityala201
 
-GitHub Pages link: https://github.com/asrithadaida/GDP_ECommerce_Project
+GitHub Project link: https://github.com/asrithadaida/GDP_ECommerce_Project
 
 * Strengths
 * HTML
@@ -44,7 +44,7 @@ GitHub Pages link: https://github.com/asrithadaida/GDP_ECommerce_Project
 
 GitHub Username: asrithadaida
 
-GitHub Pages link: https://github.com/asrithadaida/GDP_ECommerce_Project
+GitHub Project link: https://github.com/asrithadaida/GDP_ECommerce_Project
 
 * Strengths
 * Java
@@ -56,7 +56,7 @@ GitHub Pages link: https://github.com/asrithadaida/GDP_ECommerce_Project
 
 GitHub Username: sai000teja007
 
-GitHub Pages link: https://github.com/asrithadaida/GDP_ECommerce_Project
+GitHub Project link: https://github.com/asrithadaida/GDP_ECommerce_Project
 
 * Strengths
 * Java
