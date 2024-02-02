@@ -5,11 +5,11 @@ GitHub Username: kodhandampriyankareddy
 GitHub Pages link:
 
 * Strengths
-  * HTML
-  * CSS
-  * Selenium Testing
-  * Java
-  * SQL
+* HTML
+* CSS
+* Selenium Testing
+* Java
+* SQL
 
 GitHub Username: SravyaVannemreddy
 
