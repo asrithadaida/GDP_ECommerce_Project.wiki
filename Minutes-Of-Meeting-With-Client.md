@@ -28,4 +28,4 @@ for the next meeting , we are going to come up with the first iteration of funct
 Decide on the technologies we are going to use.
 
 #### Next meeting
-07/01/2024
+02/07/2024
