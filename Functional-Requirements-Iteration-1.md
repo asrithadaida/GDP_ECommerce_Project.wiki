@@ -18,7 +18,7 @@ The functional requirements for our e-commerce shoe shopping system “Happy Fee
 #### Optional Functional Requirements:
 15. The system MAY implement live chat or messaging with customer support.
 16. The system MAY give suggestions for different shoes of the same size.
-Unfavorable functional requirements:
+#### Unfavorable functional requirements:
 17.The system SHALL NOT store user passwords in decrypted format in database.
 
 This list of functional requirements would enhance the overall customer experience.
