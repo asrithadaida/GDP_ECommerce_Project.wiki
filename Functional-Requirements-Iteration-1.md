@@ -1,37 +1,27 @@
-1. Login page for E-Commerce for Happy Feet.
-    * The user SHALL be able to create their own account to login.
-    * Account credentials must be encrypted.
-    * When a user creates an account, it may store the user's information.
+The functional requirements for our e-commerce shoe shopping system “Happy Feet” include the functions and features of the application in order to meet the customer’s needs and expectations. The following are the list of initial functional requirements for our web-application system.
+#### Required Functional Requirements:
+1. The system SHALL allow customers to create an account.
+2. The system SHALL allow sellers to create an account.
+3. The system SHALL create user profiles for customers with personal details, order history and preferences.
+4. The system SHALL allow sellers to upload their products with the required information of the shoes, like images, description, price, size etc.
+5. The system SHALL provide the functionality of filtering the products based on shoe categories, shoe size, shoe price etc.
+6. The system SHALL provide a cart to add the selected shoes.
+7. The system SHALL enable secure online payments.
+8. The system SHALL provide the passwords in encrypted format.
+#### Suggested Functional Requirements:
+9. The system SHOULD implement an email or push notification for order confirmation.
+10. The system SHOULD allow users to add their desired shoes to a list.
+11. The system SHOULD provide shipment tracking and delivery updates.
+12. The system SHOULD process easy return and refund policies.
+13. The system SHOULD allow customers to leave feedback and reviews about the shoes they bought.
+14. The system SHOULD allow sellers to create and manage discounts for the selected shoes.
+#### Optional Functional Requirements:
+15. The system MAY implement live chat or messaging with customer support.
+16. The system MAY give suggestions for different shoes of the same size.
+Unfavorable functional requirements:
+17.The system shall not store user passwords in decrypted format in database.
 
-2. Login to the Happy Feet application.
-    * The user SHALL be able to login to the application if they already have a user account.
+This list of functional requirements would enhance the overall customer experience.
 
-3. Login for business inventory.
-    * Business owners SHALL be able to add or modify the inventory.
-   
-4. Search for shoes.
-    * The user SHALL be able to search for the required shoe types.
-    * The user MUST select the shoe size.
-    * The user SHALL search for brands and products.
-
-5. Adding products to the wishlist.
-    * The user SHALL be able to add products to their wishlist.
-
-6. Database.
-    * In databases, collection must be created for users, products, and brands.
-    * Passwords SHALL be stored in encrypted format.
-    * The product model should be able to accommodate the different sizes of the same product.
   
-
-
-
-
-
-
-
-
-
-
-
-
 
