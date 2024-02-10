@@ -12,7 +12,7 @@ As I’m new to the Happy feet website, I would like to register for an account 
 **_Interactions:_** <br>
 i) Seller will be asked for name, email, phone number, password, brand name. <br>
 ii) System checks if the given details are correct. <br>
-iii) System creates a new profile for the seller. <br>
+iii) System creates a new profile for the seller. 
 <br> _**O/P:**_ Profile creation and success message. <br>
 #### <br>**Use case 3: User login:**
 **_Goal:_**
