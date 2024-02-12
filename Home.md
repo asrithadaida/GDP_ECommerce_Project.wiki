@@ -9,7 +9,7 @@ Welcome to the E-Commerce-Shopping wiki!
 
 [Proposed Prototypes](https://github.com/asrithadaida/GDP_ECommerce_Project/wiki/List-of-Proposed-Prototypes)
 
-[Use Cases](https://github.com/asrithadaida/GDP_ECommerce_Project/wiki/Use-Cases)
+[Use Cases (Iteration 1)](https://github.com/asrithadaida/GDP_ECommerce_Project/wiki/Use-Cases)
 
 #### Meetings
 [Meeting Minutes](https://github.com/asrithadaida/GDP_ECommerce_Project/wiki/Minutes-Of-Meeting-With-Client)
