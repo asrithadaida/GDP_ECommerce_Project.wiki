@@ -7,6 +7,8 @@ Welcome to the E-Commerce-Shopping wiki!
 
 [About the Developers](https://github.com/asrithadaida/GDP_ECommerce_Project/wiki/About-the-Developers)
 
+[Proposed Prototypes](https://github.com/asrithadaida/GDP_ECommerce_Project/wiki/List-of-Proposed-Prototypes)
+
 #### Meetings
 [Meeting Minutes](https://github.com/asrithadaida/GDP_ECommerce_Project/wiki/Minutes-Of-Meeting-With-Client)
 
