@@ -8,7 +8,7 @@ The functional requirements for our e-commerce shoe shopping system “Happy Fee
 6. The system SHALL provide a cart to add the selected shoes.
 7. The system SHALL enable the order processing.
 8. The system SHALL process easy return and refund policies.
-9. The system SHALL provide delivery process.
+9. The system SHALL provide delivery options and enable delivery of the product.
 10. The system SHALL enable secure online payments.
 11. The system SHALL provide the passwords in encrypted format.
 #### Suggested Functional Requirements:
