@@ -1,31 +1,35 @@
 
 Summary of Data to Store:
-Customer Information:
 
-Name
-Email
-Address
-Phone number
-Payment details
-Product Details:
+* Customer Information:
 
-Product name
-Description
-Price
-Inventory count
-Order Information:
+* Name
+* Email
+* Address
+* Phone number
+* Payment details
 
-Order ID
-Customer ID
-Product(s) ordered
-Quantity
-Total price
-Order date
-User Accounts:
+* Product Details:
 
-Username
-Password (encrypted)
-Role (customer, admin)
+* Product name
+* Description
+* Price
+* Inventory count
+
+* Order Information:
+
+* Order ID
+* Customer ID
+* Product(s) ordered
+* Quantity
+* Total price
+* Order date
+
+* User Accounts:
+
+* Username
+* Password (encrypted)
+* Role (customer, admin)
 
 Initial Plans 
 1. Access limitations
@@ -35,21 +39,22 @@ To manage permissions, distinguish between client, admin, and other roles.
 Passwords and payment information are examples of sensitive data that should beO encrypted.
 To protect data while it is being sent between clients and servers, use HTTPS.
 
-The following is a mapping of the functional need of user registration to data storage:
-User Registration (Functional Requirement):
-corresponds to the process of entering and keeping customer records in the database.
-requires keeping track of client information, including address, email, and name.
+1. The following is a mapping of the functional need of user registration to data storage:
 
-Product Display (Functional Requirement):
-It is the product information from the database.
-It requires accurate storage and the retrieval of product details like name, price, size, brand, description of the product.
+1. User Registration (Functional Requirement):
+1. Maps to the process of entering and keeping customer records in the database.
+2. requires keeping track of client information, including address, email, and name.
 
-Order Placement (Functional Requirement):
-It maps to the storage of order records in database.
-It requires orders associated with customer id's and contains product details and quantities.
+1. Product Display (Functional Requirement):
+1. It is the product information from the database.
+2. It requires accurate storage and the retrieval of product details like name, price, size, brand, description of the product.
 
-Authentication and Authorization (Functional Requirement):
-It maps to user account management to the database.
-It has secured storage of usernames and encrypted passwords with access control.
+1. Order Placement (Functional Requirement):
+1. It maps to the storage of order records in database.
+2. It requires orders associated with customer id's and contains product details and quantities.
+
+1. Authentication and Authorization (Functional Requirement):
+1. It maps to user account management to the database.
+2. It has secured storage of usernames and encrypted passwords with access control.
 
 By matching functional requirements to data storage, the system ensures that the data storage supports the primary features and functionalities of the e-commerce application. This alignment helps to achieve business objectives and user expectations while maintaining data security and integrity practices.
