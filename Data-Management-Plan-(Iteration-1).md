@@ -69,4 +69,8 @@ The following is a mapping of the functional need of user registration to data s
  1. It maps to user account management to the database.
  2. It has secured storage of usernames and encrypted passwords with access control.
 
+ER Diagram:
+![Database ER diagram (crow's foot)](https://github.com/asrithadaida/GDP_ECommerce_Project/assets/137849928/eecfe4de-d092-4228-b9cc-39f0dc1a195e)
+
+
 By matching functional requirements to data storage, the system ensures that the data storage supports the primary features and functionalities of the e-commerce application. This alignment helps to achieve business objectives and user expectations while maintaining data security and integrity practices.
