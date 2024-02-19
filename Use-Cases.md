@@ -41,6 +41,7 @@ iii) System creates a new profile for the seller.
 <br> ii)System stores the products.
 <br> iii)System provides customers with the seller provided products.
 <br>**_O/P:_** Uploaded products will be displayed in the application.
+
 ![image](https://github.com/asrithadaida/GDP_ECommerce_Project/assets/137849928/ed9d0ed0-95bc-46e1-998d-b80ad456ba54)
 
 
@@ -51,6 +52,7 @@ iii) System creates a new profile for the seller.
 i) User enters keywords like brand, color etc. on the search bar. <br>
 ii) System handles the search.
 <br>**_O/P:_** A list of shoes matching the search criteria is displayed. If the search does not result anything, a toast message like “Not found” will be shown.
+
 ![image](https://github.com/asrithadaida/GDP_ECommerce_Project/assets/137849928/3c46ecca-2b38-4506-a1f4-a976e8a4181a)
 
 
@@ -61,6 +63,7 @@ ii) System handles the search.
 i)  Users searches for the shoes and add the selected ones to the cart. <br>
 ii) System adds the products to the customer’s cart. 
 <br>**_O/P:_** Selected shoes are added to the customer’s shopping cart.
+
 ![image](https://github.com/asrithadaida/GDP_ECommerce_Project/assets/137849928/df527800-f5f5-489f-b22e-4942fbf84a3a)
 
 
