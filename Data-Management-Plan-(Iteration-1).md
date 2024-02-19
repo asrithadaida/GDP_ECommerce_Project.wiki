@@ -5,9 +5,9 @@ Customer Information:
 
 * Name
 * Email
-* Address
-* Phone number
-* Payment details
+* Password
+* Profile Information
+* Purchased Products
 
 Product Details:
 
@@ -15,6 +15,8 @@ Product Details:
 * Description
 * Price
 * Inventory count
+* Size
+* Image
 
 Order Information:
 
@@ -24,6 +26,14 @@ Order Information:
 * Quantity
 * Total price
 * Order date
+
+Seller Information:
+
+* Name
+* Email
+* Password
+* Profile Information
+* Product Details
 
 User Accounts:
 
