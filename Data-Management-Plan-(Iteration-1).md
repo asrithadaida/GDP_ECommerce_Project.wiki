@@ -11,10 +11,11 @@ Customer Information:
 
 Product Details:
 
+* ProductID
+* SellerID
 * Product name
 * Description
 * Price
-* Inventory count
 * Size
 * Image
 
@@ -35,11 +36,13 @@ Seller Information:
 * Profile Information
 * Product Details
 
-User Accounts:
+Transaction:
 
-* Username
-* Password (encrypted)
-* Role (customer, admin)
+* TransactionID
+* BuyerID
+* ProductID
+* Purchase details
+
 ER Diagram:
 
 
@@ -70,7 +73,7 @@ The following is a mapping of the functional need of user registration to data s
  2. It has secured storage of usernames and encrypted passwords with access control.
 
 ER Diagram:
-![Database ER diagram (crow's foot)](https://github.com/asrithadaida/GDP_ECommerce_Project/assets/137849928/eecfe4de-d092-4228-b9cc-39f0dc1a195e)
+![image](https://github.com/asrithadaida/GDP_ECommerce_Project/assets/137849928/20d2dbae-32d2-4ef1-ac0b-1b8b342d35c8)
 
 
 By matching functional requirements to data storage, the system ensures that the data storage supports the primary features and functionalities of the e-commerce application. This alignment helps to achieve business objectives and user expectations while maintaining data security and integrity practices.
