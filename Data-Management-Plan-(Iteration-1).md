@@ -41,8 +41,9 @@ Transaction:
 * TransactionID
 * BuyerID
 * ProductID
-* Purchase detailsInitial Plans 
+* Purchase details
 
+Initial Plans
 
 1. Access limitations
 * To limit access based on user roles, use role-based access control, or RBAC.
@@ -73,7 +74,7 @@ ER Diagram:
 
 
 
-![image](https://github.com/asrithadaida/GDP_ECommerce_Project/assets/137849928/20d2dbae-32d2-4ef1-ac0b-1b8b342d35c8)
+![image](https://github.com/asrithadaida/GDP_ECommerce_Project/assets/137849928/d898c561-e9d1-4379-bfc7-c0916ba3763a)
 
 
 By matching functional requirements to data storage, the system ensures that the data storage supports the primary features and functionalities of the e-commerce application. This alignment helps to achieve business objectives and user expectations while maintaining data security and integrity practices.
