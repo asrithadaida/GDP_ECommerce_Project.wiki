@@ -42,6 +42,8 @@ Transaction:
 * BuyerID
 * ProductID
 * Purchase detailsInitial Plans 
+
+
 1. Access limitations
 * To limit access based on user roles, use role-based access control, or RBAC.
 * To manage permissions, distinguish between client, admin, and other roles.
@@ -68,6 +70,9 @@ The following is a mapping of the functional need of user registration to data s
  2. It has secured storage of usernames and encrypted passwords with access control.
 
 ER Diagram:
+
+
+
 ![image](https://github.com/asrithadaida/GDP_ECommerce_Project/assets/137849928/20d2dbae-32d2-4ef1-ac0b-1b8b342d35c8)
 
 
