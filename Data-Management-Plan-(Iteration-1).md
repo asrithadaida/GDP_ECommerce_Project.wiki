@@ -41,12 +41,7 @@ Transaction:
 * TransactionID
 * BuyerID
 * ProductID
-* Purchase details
-
-ER Diagram:
-
-
-Initial Plans 
+* Purchase detailsInitial Plans 
 1. Access limitations
 * To limit access based on user roles, use role-based access control, or RBAC.
 * To manage permissions, distinguish between client, admin, and other roles.
