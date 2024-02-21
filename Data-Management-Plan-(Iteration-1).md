@@ -7,7 +7,7 @@ Customer Information:
 * Email
 * Password
 * Profile Information
-* Purchased Products
+* Orders Placed
 
 Product Details:
 
@@ -74,7 +74,6 @@ ER Diagram:
 
 
 
-![image](https://github.com/asrithadaida/GDP_ECommerce_Project/assets/137849928/d898c561-e9d1-4379-bfc7-c0916ba3763a)
-
+![image](https://github.com/asrithadaida/GDP_ECommerce_Project/assets/137849928/4c4d6ade-8b9c-486e-abbe-dd059f5432fe)
 
 By matching functional requirements to data storage, the system ensures that the data storage supports the primary features and functionalities of the e-commerce application. This alignment helps to achieve business objectives and user expectations while maintaining data security and integrity practices.
