@@ -24,9 +24,15 @@ Order:
 * Order ID
 * Customer ID
 * ProductID
-* Quantity
 * Total price
 * Order date
+
+Order Item
+* OrderItemID
+* OrderID
+* ProductID
+* Quantity
+* Price
 
 Seller
 
@@ -36,11 +42,31 @@ Seller
 * Profile Information
 * Product ID
 
-Transaction:
+Cart
+* Cart ID
+* Customer ID
+* Product ID
+* Quantity
 
-* TransactionID
-* OrderID
-* Purchase details
+Wishlist
+* Wishlist ID
+* Customer ID
+* Product ID
+
+ShipmentAddress
+* ShipmentID
+* CustomerID
+* Address
+* City
+* State
+* Country
+* Zipcode
+
+Payment
+* PaymentID
+* Date
+* Payment_method
+* CustomerID
 
 Initial Plans
 
@@ -73,7 +99,8 @@ ER Diagram:
 
 
 
-![image](https://github.com/asrithadaida/GDP_ECommerce_Project/assets/137849928/c5b23d21-95db-42a6-93ef-595601edb5bb)
+![image](https://github.com/asrithadaida/GDP_ECommerce_Project/assets/137849928/40d928f1-4d7b-417b-9ce9-3047c753b041)
+
 
 
 By matching functional requirements to data storage, the system ensures that the data storage supports the primary features and functionalities of the e-commerce application. This alignment helps to achieve business objectives and user expectations while maintaining data security and integrity practices.
