@@ -99,7 +99,7 @@ ER Diagram:
 
 
 
-![image](https://github.com/asrithadaida/GDP_ECommerce_Project/assets/137849928/40d928f1-4d7b-417b-9ce9-3047c753b041)
+![image](https://github.com/asrithadaida/GDP_ECommerce_Project/assets/137849928/52eb1ecf-48af-4dca-a509-a078d25ee48f)
 
 
 
