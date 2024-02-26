@@ -36,6 +36,7 @@ Order Item
 
 Seller
 
+* SellerID
 * Name
 * Email
 * Password
