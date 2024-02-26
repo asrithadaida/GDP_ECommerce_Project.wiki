@@ -3,11 +3,11 @@ Summary of Data to Store:
 
 Customer:
 
+* CustomerID
 * Name
 * Email
 * Password
-* Profile Information
-* Orders Placed
+* Phone Number
 
 Product:
 
@@ -30,7 +30,7 @@ Order:
 Order Item
 * OrderItemID
 * OrderID
-* ProductID
+* OrderDate
 * Quantity
 * Price
 
