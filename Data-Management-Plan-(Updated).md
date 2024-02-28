@@ -24,6 +24,7 @@ Order:
 * Order ID
 * Customer ID
 * ProductID
+* ShipmentID
 * Total price
 * Order date
 
@@ -100,7 +101,8 @@ ER Diagram:
 
 
 
-![image](https://github.com/asrithadaida/GDP_ECommerce_Project/assets/137849928/52eb1ecf-48af-4dca-a509-a078d25ee48f)
+![image](https://github.com/asrithadaida/GDP_ECommerce_Project/assets/137849928/c4afe371-4c08-41a6-b706-cc1c34598e9f)
+
 
 
 
