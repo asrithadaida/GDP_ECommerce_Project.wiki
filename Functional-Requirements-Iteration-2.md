@@ -11,16 +11,17 @@ The functional requirements for our e-commerce shoe shopping system “Happy Fee
 9. The system SHALL provide delivery options and enable delivery of the product.
 10. The system SHALL enable secure online payments.
 11. The system SHALL provide the passwords in encrypted format.
+12. The system SHALL allow filtering and sorting the products.
 #### Suggested Functional Requirements:
-12. The system SHOULD allow users to add their desired shoes to a list.
-13. The system SHOULD maintain order history and preferences for each customer.
-14. The system SHOULD allow customers to leave feedback and reviews about the shoes they bought.
-15. The system SHOULD allow sellers to create and manage discounts for the selected shoes.
+13. The system SHOULD allow users to add their desired shoes to a list.
+14. The system SHOULD maintain order history and preferences for each customer.
+15. The system SHOULD allow customers to leave feedback and reviews about the shoes they bought.
+16. The system SHOULD allow sellers to create and manage discounts for the selected shoes.
 #### Optional Functional Requirements:
-16. The system MAY implement live chat or messaging with customer support.
-17. The system MAY give suggestions for different shoes of the same size.
+17. The system MAY implement live chat or messaging with customer support.
+18. The system MAY give suggestions for different shoes of the same size.
 #### Unfavorable functional requirements:
-18.The system SHALL NOT store user passwords in decrypted format in database.
+19.The system SHALL NOT store user passwords in decrypted format in database.
 
 This list of functional requirements would enhance the overall customer experience.
 
