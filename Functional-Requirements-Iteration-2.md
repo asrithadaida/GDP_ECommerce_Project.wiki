@@ -1,6 +1,6 @@
 Functional requirements for the Second iteration, we are going to focus on the points mentioned below.
 
-Required Functional requirements:
+**Required Functional requirements:**
 
 1.The System SHALL allow user to Wishlist the products.
 
@@ -26,7 +26,7 @@ Required Functional requirements:
 
 12.The System SHALL allow application to include FAQ section to address common queries.
 
-Suggested Requirements:
+**Suggested Requirements:**
 
 13.The System SHOULD allow user to provide product recommendation based on user behavior such as recently viewed items, or items frequently purchased together.
 
@@ -35,7 +35,7 @@ Suggested Requirements:
 15.The System SHOULD allow to post content such as review, comments, photos.
 
 
-Optional Requirements:
+**Optional Requirements:**
 
 16.The System MAY allow user for the virtual try-on.
 
@@ -45,6 +45,6 @@ Optional Requirements:
 
 19.The System MAY allow user offering gift cards or vouchers.
 
-Unfavorable Requirements:
+**Unfavorable Requirements:**
 
 20.The System SHALLNOT display the misleading or inaccurate information.
