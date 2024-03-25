@@ -1,50 +1,28 @@
-Functional requirements for the Second iteration, we are going to focus on the points mentioned below.
+The functional requirements for our e-commerce shoe shopping system “Happy Feet” include the functions and features of the application in order to meet the customer’s needs and expectations. The following are the list of initial functional requirements for our web-application system.
+#### Required Functional Requirements:
+1. The system SHALL allow customers to create an account.
+2. The system SHALL allow sellers to create an account.
+3. The system SHALL create user profiles for customers.
+4. The system SHALL allow sellers to upload their products with the required information of the shoes, like images, description, price, size etc.
+5. The system SHALL provide the functionality of filtering the products based on shoe categories, shoe size, shoe price etc.
+6. The system SHALL provide a cart to add the selected shoes.
+7. The system SHALL enable the order processing.
+8. The system SHALL process easy return and refund policies.
+9. The system SHALL provide delivery options and enable delivery of the product.
+10. The system SHALL enable secure online payments.
+11. The system SHALL provide the passwords in encrypted format.
+#### Suggested Functional Requirements:
+12. The system SHOULD allow users to add their desired shoes to a list.
+13. The system SHOULD maintain order history and preferences for each customer.
+14. The system SHOULD allow customers to leave feedback and reviews about the shoes they bought.
+15. The system SHOULD allow sellers to create and manage discounts for the selected shoes.
+#### Optional Functional Requirements:
+16. The system MAY implement live chat or messaging with customer support.
+17. The system MAY give suggestions for different shoes of the same size.
+#### Unfavorable functional requirements:
+18.The system SHALL NOT store user passwords in decrypted format in database.
 
-**Required Functional requirements:**
+This list of functional requirements would enhance the overall customer experience.
 
-1.The System SHALL allow user to Wishlist the products.
+  
 
-2.The System SHALL allow the support of filtering and sorting the products.
-
-3.The System SHALL allow the user to search the products using keywords.
-
-4.The System SHALL allow search functionality to return the reluctant results data quickly.
-
-5.The System SHALL allow user to modify and view the contents of products in the cart.
-
-6.The System SHALL allow user to be able to calculate the total price in the cart.
-
-7.The System SHALL allow user to use the different mode of payments.
-
-8.The System SHALL allow user to update the account information like username, passwords, shipping address.
-
-9.The System SHALL allow user to be notified about the product which is out of stock.
-
-10.The System SHALL allow the application to load quickly and efficiently.
-
-11.The System SHALL allow users to have a way to contact customer support for assistance.
-
-12.The System SHALL allow application to include FAQ section to address common queries.
-
-**Suggested Requirements:**
-
-13.The System SHOULD allow user to provide product recommendation based on user behavior such as recently viewed items, or items frequently purchased together.
-
-14.The System SHOULD allow user for the advanced product search such as specific criteria.
-
-15.The System SHOULD allow to post content such as review, comments, photos.
-
-
-**Optional Requirements:**
-
-16.The System MAY allow user for the virtual try-on.
-
-17.The System MAY allow users compare the products side-by-side.
-
-18.The System MAY allow users implementing the membership rewards program or discounts.
-
-19.The System MAY allow user offering gift cards or vouchers.
-
-**Unfavorable Requirements:**
-
-20.The System SHALLNOT display the misleading or inaccurate information.
