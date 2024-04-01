@@ -18,6 +18,9 @@ The footwear sector has several challenges in the ever-changing world of e-comme
 - Customers are not encouraged to buy shoes online for lengthy return and exchange processes.
 - Uncertain policies and prolonged return processes frustrate customers and stop them from shopping again.
 
+### Search and Navigation:
+- Customers could not reach the desired product easily because of poor search and navigation provided in the application.
+
 ### Not so effective Product Display:
 - Increasing shoe display creativity is important for raising consumer satisfaction and increasing revenue.
 
