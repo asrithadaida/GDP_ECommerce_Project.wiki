@@ -9,19 +9,7 @@ _**_O/P_:**_ Profile creation and success message. <br>
 
 ![image](https://github.com/asrithadaida/GDP_ECommerce_Project/assets/137849928/265b667a-a534-4a12-8392-3dfa4b77e0e1)
 
-#### **Use case 2: Seller registration** 
-**_Goal:_ <br>**
-As I’m new to the Happy feet website, I would like to register for an account to add my products. <br>
-**_Interactions:_** <br>
-i) Seller will be asked for name, email, phone number, password, brand name. <br>
-ii) System checks if the given details are correct. <br>
-iii) System creates a new profile for the seller. 
-<br> _**O/P:**_ Profile creation and success message. <br>
-
-![image](https://github.com/asrithadaida/GDP_ECommerce_Project/assets/137849928/f2a23af5-f4eb-4de1-8ec4-38bce58681e8)
-
-
-#### <br>**Use case 3: User login:**
+#### <br>**Use case 2: User login:**
 **_Goal:_**
 <br>As a registered user, I want to login to my account to access my profile.
 <br>**_Interactions:_**
@@ -33,7 +21,7 @@ iii) System creates a new profile for the seller.
 
 ![image](https://github.com/asrithadaida/GDP_ECommerce_Project/assets/137849928/9819bab7-955b-4753-b2a1-5399627f2a32)
 
-#### **Use case 4: Product Upload**
+#### **Use case 3: Product Upload**
 **_Goal:_**
 <br>As a seller, I would like to upload the new products along with the details. So that the customers can view the products.
 <br> **_Interactions:_**
@@ -45,7 +33,7 @@ iii) System creates a new profile for the seller.
 ![image](https://github.com/asrithadaida/GDP_ECommerce_Project/assets/137849928/ed9d0ed0-95bc-46e1-998d-b80ad456ba54)
 
 
-#### **Use case 5: Search for Shoes**
+#### **Use case 4: Search for Shoes**
 **_Goal:_**
 <br>As a customer, I would like to search for shoes based on the required criteria.
 <br>**_Interactions:_** <br>
@@ -56,7 +44,7 @@ ii) System handles the search.
 ![image](https://github.com/asrithadaida/GDP_ECommerce_Project/assets/137849928/3c46ecca-2b38-4506-a1f4-a976e8a4181a)
 
 
-#### **Use case 6: Add products to cart**
+#### **Use case 5: Add products to cart**
 **_Goal:_**
 <br>As a customer, I would like to add the products which I like to buy to my cart for purchase.
 <br>**_Interaction:_** <br>
@@ -67,7 +55,7 @@ ii) System adds the products to the customer’s cart.
 ![image](https://github.com/asrithadaida/GDP_ECommerce_Project/assets/137849928/df527800-f5f5-489f-b22e-4942fbf84a3a)
 
 
-#### <br>**Use case 7: Order placement**
+#### <br>**Use case 6: Order placement**
 <br>**_Goal:_** As a customer, I would like to complete the order of the products in my cart.
 <br>**_Interactions:_** <br>
 i)  The user checks the shoes in the cart. <br>
@@ -77,7 +65,7 @@ iii) System processes the payment and completes the order placement.
 
 ![image](https://github.com/asrithadaida/GDP_ECommerce_Project/assets/137849928/67f3995b-7b68-4353-a3b4-ab8a6d3ad99a)
 
-#### <br>**Use case 8: Order Management**
+#### <br>**Use case 7: Order Management**
 <br>**_Goal:_** 
 <br>As a customer, I would like to return or replace the product I have purchased.
 <br>**_Interactions:_** <br>
