@@ -1,3 +1,9 @@
+Date: 01/26/2024
+
+Time: 09:15 AM - 09:30 AM
+
+Location: GS 1050
+
 #### People in the meeting:
 Dr. Mark Chai (Client)<br>
 Sravya Vannemreddy - s564547 - Team Leader<br>
