@@ -1,4 +1,4 @@
-1. Product: We shall use product.json file with the sample content
+_1. Product: We shall use product.json file with the sample content_
 
 [
   {
@@ -27,7 +27,7 @@
   }
 ]
 
-2. Customer : We shall use customer.json file with the sample content
+_2. Customer : We shall use customer.json file with the sample content_
 
 customer:
 [
@@ -54,7 +54,7 @@ customer:
   }
 ]
 
-3. order: We shall use order.json file with the sample content
+_3. order: We shall use order.json file with the sample content_
 
 [
   {
@@ -80,7 +80,7 @@ customer:
   }
 ]
 
-4. order item: We shall use orderItem.json file with the sample content
+_4. order item: We shall use orderItem.json file with the sample content_
 
 [
   {
@@ -106,7 +106,7 @@ customer:
   }
 ]
 
-5. cart: We shall use cart.json file with the sample content
+_5. cart: We shall use cart.json file with the sample content_
 
 [
   {
@@ -129,7 +129,7 @@ customer:
   }
 ]
 
-6. wishlist: We shall use wishlist.json file with the sample content
+_6. wishlist: We shall use wishlist.json file with the sample content_
 
 [
   {
@@ -149,7 +149,7 @@ customer:
   }
 ]
 
-7. payment: We shall use payment.json file with the sample content
+_7. payment: We shall use payment.json file with the sample content_
 
 [
   {
@@ -172,7 +172,7 @@ customer:
   }
 ]
 
-8. shipment: We shall use shipment.json file with the sample content
+_8. shipment: We shall use shipment.json file with the sample content_
 
 [
   {
