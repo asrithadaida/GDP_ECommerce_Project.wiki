@@ -26,3 +26,5 @@ Welcome to the E-Commerce-Shopping wiki!
 [Meeting Minutes - 2](https://github.com/asrithadaida/GDP_ECommerce_Project/wiki/Minutes-of-Meeting-With-Client-%E2%80%90-2)
 
 ### Development
+
+[About Happy Feet](https://github.com/asrithadaida/GDP_ECommerce_Project/wiki/Happy-Feet)
