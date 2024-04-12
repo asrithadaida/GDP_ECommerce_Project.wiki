@@ -1,3 +1,5 @@
+# Happy Feet!!!
+
 Welcome to the E-Commerce-Shopping wiki!
 
 #### Project Information
