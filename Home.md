@@ -22,6 +22,7 @@ Welcome to the E-Commerce-Shopping wiki!
 
 ### Meetings
 [Meeting Minutes](https://github.com/asrithadaida/GDP_ECommerce_Project/wiki/Minutes-Of-Meeting-With-Client)
+
 [Meeting Minutes - 2](https://github.com/asrithadaida/GDP_ECommerce_Project/wiki/Minutes-of-Meeting-With-Client-%E2%80%90-2)
 
 ### Development
