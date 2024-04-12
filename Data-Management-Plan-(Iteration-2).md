@@ -12,7 +12,6 @@ Customer:
 Product:
 
 * ProductID
-* SellerID
 * Product name
 * Description
 * Price
@@ -34,15 +33,6 @@ Order Item
 * OrderDate
 * Quantity
 * Price
-
-Seller
-
-* SellerID
-* Name
-* Email
-* Password
-* Profile Information
-* Product ID
 
 Cart
 * Cart ID
