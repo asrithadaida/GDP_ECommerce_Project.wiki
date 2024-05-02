@@ -5,7 +5,7 @@
 | Asritha Daida | User Profile Page(Create a profile page for each user where they can view their account details) | Completed |
 | Kavya Sree Konda | Forgot Password link(Create a link for forgot password, where user can recreate the password) | Completed |
 | Sravya Vannemreddy | Cart page(Implement code to give quantity of each products) | Completed |
-| Sai Teja Thatikonda | Home page(Reviews of each product on home page) | Completed |
+| Sai Teja Thatikonda | Product page(Reviews of each product in product page) | Completed |
 | Naresh Chityala | Product page(Implement code to finalize the quantity of each product) | Completed |
 | Priyanka Reddy Kodhandam | User logout(Implement logout button to each user) | Completed |
 
@@ -19,7 +19,7 @@ We Completed all the tasks from previous iteration plan.
 | Asritha Daida | Add product history to the profile page | Demostration of adding products previusly bought by the customer |
 | Kavya Sree Konda | Register link for customer | Demonstration of Register link availability for users if they are not logged in. |
 | Sravya Vannemreddy | Total price of all the products | Demonstration of calculating the total price of the products in the cart |
-| Sai Teja Thatikonda | Product review functionality on product page | Demonstration of product review of each product |
+| Sai Teja Thatikonda | Product ratings on home page | Demonstration of product ratings of each product |
 | Naresh Chityala | SignIn link for the customer on product page | Demonstartion of  signIn link in the product page if the user is not logged in|
 | Priyanka Reddy Kodhandam | Implement "Add to cart" button on product page | Implementation of code related to a button in product page |
 
