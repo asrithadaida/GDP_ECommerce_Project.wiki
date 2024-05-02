@@ -10,18 +10,18 @@
 | Priyanka Reddy Kodhandam | User logout(Implement logout button to each user) | Completed |
 
 ### • Which tasks from the previous iteration plan will you move to this current plan?
-We Completed all the previous iteration plan.
+We Completed all the tasks from previous iteration plan.
 
 ### • An assignment of tasks to each group member.
 
 | Student | Task | Verification |
 |-------|----|-------------|
-| Asritha Daida | Add product history to the profile page | Implemented code in vscode and pushed it to git |
-| Kavya Sree Konda | Register link for customer | Implemented code in vscode and pushed it to git |
-| Sravya Vannemreddy | Total price of all the products | Implemented code in vscode and pushed it to git |
-| Sai Teja Thatikonda | Product review functionality on product page | Implemented code in vscode and pushed it to git |
-| Naresh Chityala | SignIn link for the customer on product page | Implemented code in vscode and pushed it to git |
-| Priyanka Reddy Kodhandam | Implement "Add to cart" button on product page | Implemented code in vscode and pushed it to git |
+| Asritha Daida | Add product history to the profile page | Demostration of adding products previusly bought by the customer |
+| Kavya Sree Konda | Register link for customer | Demonstration of Register link availability for users if they are not logged in. |
+| Sravya Vannemreddy | Total price of all the products | Demonstration of calculating the total price of the products in the cart |
+| Sai Teja Thatikonda | Product review functionality on product page | Demonstration of product review of each product |
+| Naresh Chityala | SignIn link for the customer on product page | Demonstartion of  signIn link in the product page if the user is not logged in|
+| Priyanka Reddy Kodhandam | Implement "Add to cart" button on product page | Implementation of code related to a button in product page |
 
 
 ### • A concrete plan for demonstrating that every task has been completed.
