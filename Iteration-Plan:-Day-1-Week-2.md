@@ -10,6 +10,7 @@
 |Priyanka Reddy Kodhandam| Implement "Add to cart" button on product page | Completed |
 
 • Which tasks from the previous iteration plan will you move to this current plan?
+
 We completed all the tasks from the previous iteration plan.
 
 • An assignment of tasks to each group member.
