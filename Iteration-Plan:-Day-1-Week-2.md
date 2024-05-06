@@ -27,4 +27,5 @@ We completed all the tasks from the previous iteration plan.
 |Priyanka Reddy Kodhandam| Add filtering functionality on the home page | Demonstration of adding the filtering functionality on the home page. |
 
 **• A concrete plan for demonstrating that every task has been completed.**
+
 To demonstrate that every task needs to be done, we are breaking down the tasks into manageable steps and assigning tasks to every individual in our team. We are regularly reviewing the procedures to help validate the completed tasks. For every iteration, we verify that the tasks that are done meet our functionality requirements.
