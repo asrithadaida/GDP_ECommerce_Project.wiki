@@ -10,6 +10,7 @@
 | Priyanka Reddy Kodhandam | Add filtering functionality on the home page | Pending | Working on the login related to retrieve filtered data from database. |
 
 **• Which tasks from the previous iteration plan will you move to this current plan?**
+
 All pending tasks from the previous iteration are moving to this current paln.
 
 **• An assignment of tasks to each group member.**
