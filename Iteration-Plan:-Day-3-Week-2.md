@@ -6,7 +6,7 @@
 | Kavya Sree Konda | Rating in product page. | Completed | - |
 | Sravya Vannemreddy | Submitting the ratings & calculating the average. | Completed | - |
 | Sai Teja Thatikonda | Create shipping address form. | Completed | - |
-| Naresh Chityala | Payment method page | Pending | Working on payment methods security.|
+| Naresh Chityala | Payment method page | Pending | Working on payment methods security using Stripe, facing issues with @Stripe.|
 | Priyanka Reddy Kodhandam | Add filtering functionality on the home page | Pending | Working on the login related to retrieve filtered data from database. |
 
 **• Which tasks from the previous iteration plan will you move to this current plan?**
@@ -24,4 +24,5 @@ All pending tasks from the previous iteration are moving to this current paln.
 | Priyanka Reddy Kodhandam | Add filtering functionality on the home page | Working on the login related to retrieve filtered data from database.|
 
 **• A concrete plan for demonstrating that every task has been completed.**
+
 To demonstrate that every task needs to be done, we are breaking down the tasks into manageable steps and assigning tasks to every individual in our team. We are regularly reviewing the procedures to help validate the completed tasks. For every iteration, we verify that the tasks that are done meet our functionality requirements.
