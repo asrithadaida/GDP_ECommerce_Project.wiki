@@ -24,9 +24,9 @@ Following are the tools and services used to develop Happy Feat Application
 4)	Open the VS Code Terminal.
 5)	In the terminal, use the command: cd node-app and press Enter key.
 6)	Install npm by using the command “npm install”
-7)	After successful installation of npm , change the directory to backend and start the npm by using the command “npm  start”. The backend of the app opens in a browser window.
+7)	After successful installation of npm , change the directory to backend and start the npm by using the command “npm start”. The backend of the app opens in a browser window.
 8)	It shows the output: Listening to port 3000.
 9)	Now open another VS Code terminal.
-10)	In the terminal, change the directory to "frontend" and use the command "npm start" and press Enter key.
+10)	In the terminal, change the directory to "frontend" and use the command "npm install" and run "npm start" and press Enter key.
 11)	The app opens in a browser window.
 12)	The page provides options to login or signup. We can also see the Home page and before logging in but can proceed with placing order after successful login, one can continue using or testing the application
