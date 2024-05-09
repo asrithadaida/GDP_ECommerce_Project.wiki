@@ -1,5 +1,5 @@
 **Developer Documentation**      
-******Tools/services used.******
+**Tools/services used.**           
 Following are the tools and services used to develop Happy Feat Application           
 •	React JS       
 •	Mongo DB        
