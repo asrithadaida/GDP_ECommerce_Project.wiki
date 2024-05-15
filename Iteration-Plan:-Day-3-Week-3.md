@@ -2,12 +2,12 @@
 
 | Student | Verification | Task | Reason for incomplete |
 |---------|--------------|------|-----------------------|
-| Asritha Daida | Add to cart functionality in wishlist |
-| Kavya Sree Konda | Delivery status update on order detail page |
-| Sravya Vannemreddy | Add sorting functionality on home page |
-| Sai Teja Thatikonda | payment method and status update on order detail page |
-| Naresh Chityala | Add order details link in profile page for each order |
-| Priyanka Reddy Kodhandam | Holding local data for wishlist |
+| Asritha Daida | Add to cart functionality in wishlist | Pending | Demonstraiting add to cart functionality in wishlist|
+| Kavya Sree Konda | Delivery status update on order detail page | Completed | - |
+| Sravya Vannemreddy | Add sorting functionality on home page | Completed | - |
+| Sai Teja Thatikonda | payment method and status update on order detail page | Completed | - |
+| Naresh Chityala | Add order details link in profile page for each order | Pending | Working on the User should see their orders list and their link. |
+| Priyanka Reddy Kodhandam | Holding local data for wishlist | Pending | Demonstration of holding local data for wishlist |
 
 **• Which tasks from the previous iteration plan will you move to this current plan?**
 
@@ -17,12 +17,12 @@ All pending tasks from the previous iteration are moving to this current plan.
 
 | Student | Verification | Task |
 |---------|--------------|------|
-|Asritha Daida|
+|Asritha Daida| Add to cart functionality in wishlist | Working on add to cart functionality in wishlist |
 |Kavya Sree Konda|
 |Sravya Vannemreddy|
 |Sai Teja Thatikonda|
-|Naresh Chityala|
-|Priyanka Reddy Kodhandam|
+|Naresh Chityala| Add order details link in profile page for each order | User should see their orders list and their link |
+|Priyanka Reddy Kodhandam| Holding local data for wishlist | Working on holding local data for wishlist |
 
 **• A concrete plan for demonstrating that every task has been completed.**
 
