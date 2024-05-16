@@ -18,9 +18,9 @@ All pending tasks from the previous iteration are moving to this current plan.
 | Student | Verification | Task |
 |---------|--------------|------|
 |Asritha Daida| Add to cart functionality in wishlist | Working on add to cart functionality in wishlist |
-|Kavya Sree Konda|
-|Sravya Vannemreddy|
-|Sai Teja Thatikonda|
+|Kavya Sree Konda| Test login and register functionality | Test if the user is able to login with the registered user. |
+|Sravya Vannemreddy| Test home page and the pagination on the home page | Test if the home page has the products properly and if pagination is working as expected| 
+|Sai Teja Thatikonda| Test product page | Test if the product page has add to cart functionality and ratings and review. |
 |Naresh Chityala| Add order details link in profile page for each order | User should see their orders list and their link |
 |Priyanka Reddy Kodhandam| Holding local data for wishlist | Working on holding local data for wishlist |
 
