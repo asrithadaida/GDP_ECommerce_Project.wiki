@@ -26,8 +26,16 @@
 * The system SHALL allow users to Wishlist the products
 ![image](https://github.com/asrithadaida/GDP_ECommerce_Project/assets/137372024/77e80cfa-a938-4fe7-ba5a-d2dd7a45902b)
 
+* The system SHOULD maintain order history and preferences for each customer
+![image](https://github.com/asrithadaida/GDP_ECommerce_Project/assets/137372024/3e2853f8-4d31-4c81-8c00-ddc51eab6896)
+
+* The system SHOULD allow customers to leave feedback and reviews about the shoes they bought
+![image](https://github.com/asrithadaida/GDP_ECommerce_Project/assets/137372024/0e1b2963-ef92-4c3e-bb09-78103f9b82f5)
+
+
 ## Completed(Has tests but needs more tests or fixes)
 * The system SHALL provide the functionality of filtering the products based on shoe categories, shoe size, shoe price etc.
+![image](https://github.com/asrithadaida/GDP_ECommerce_Project/assets/137372024/b5751682-d5ea-48ac-ae6d-720e32d76262)
 
 * The system SHALL provide the passwords in encrypted format
 ![image](https://github.com/asrithadaida/GDP_ECommerce_Project/assets/137372024/9c24cd09-62fc-4b9a-b7f0-a4bb2726f9f0)
@@ -37,9 +45,7 @@
 ## Completed (untested)
 
 ## Uncompleted
-* The system SHALL allow filtering and sorting the products
-* The system SHOULD maintain order history and preferences for each customer
-* The system SHOULD allow customers to leave feedback and reviews about the shoes they bought
+* The system SHALL allow filtering and sorting the products.
 
 ### Total Test cases passed
 ![image](https://github.com/asrithadaida/GDP_ECommerce_Project/assets/137372024/f13272be-f8de-4b52-b26a-9936f0dca222)
