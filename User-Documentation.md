@@ -1,6 +1,6 @@
 ## User Documentation
 
-1. Go to the project repo: Project Repo
+1. Go to the project repo: [Project Repo](https://github.com/asrithadaida/GDP_ECommerce_Project)
 1. Download the Zipfile and extract the content from file
 1. Open the extracted project folder using Visual Studio Code.
 1. Open the VS Code terminal using the shortcut: Ctrl+'
