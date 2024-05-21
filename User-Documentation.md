@@ -1,3 +1,5 @@
+## User Documentation
+
 1. Go to the project repo: Project Repo
 1. Download the Zipfile and extract the content from file
 1. Open the extracted project folder using Visual Studio Code.
@@ -70,14 +72,6 @@
 
 ![image](https://github.com/asrithadaida/GDP_ECommerce_Project/assets/137372024/6de6a9e9-33aa-4150-bdce-74798036d423)
 
-
-
-
-
-
-
-
-### User Documentation
 
 * **Return option for items**
 
